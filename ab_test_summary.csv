@@ -1,0 +1,6 @@
+Metric,Value
+Control Rate,10.00%
+Treatment Rate,10.80%
+Lift,8.00%
+Frequentist P-value,0.5579
+Bayesian Prob(Treatment > Control),72.81%
